@@ -26,7 +26,7 @@ import (
 )
 
 const (
-	MaxSimul        = 4
+	MaxSimul        = 5
 	MaxAttachedChar = 4
 	MaxPlayerNo     = MaxSimul*2 + MaxAttachedChar
 )
